@@ -1,0 +1,9 @@
+services:
+  api:
+    build: 
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: tea_auction_api
+    ports:
+      - "8000:8000"
+    restart: always
